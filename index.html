@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Title & meta are set dynamically by main.js via BUSINESS config -->
+  <title>Luxe — Loading…</title>
+  <link rel="stylesheet" href="style.css">
+
+  <!-- ① Load business config FIRST so main.js can read BUSINESS -->
+  <script src="business-config.js"></script>
+
+  <!-- Set page title/meta from config as early as possible -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      document.title = `${BUSINESS.name} — Luxury Interior Design`;
+    });
+  </script>
+</head>
+<body>
+
+  <!-- Header & Footer are injected by main.js -->
+  <main id="main-content"></main>
+
+  <script src="main.js"></script>
+</body>
+</html>
